@@ -1,14 +1,20 @@
-The basic version conatains a simple content-area in a fluid container.
+The basic version contains a simple content-area in a fluid container.
+
+<main class="container mt-4">
+    <div class="container-fluid content">	      
+		<?php echo content();?>
+	</div>  
+</main>
 
 For a sidebar is a possible code :
 
-<div class="container-fluid pb-3">
+<div class="container-fluid content pb-3">
   <div class="row">
     <div class="col-md-3 bg-body-tertiary border rounded-1">
       <!-- Sidebar content -->
    </div>
     <div class="col bg-body-tertiary border rounded-1">
-      <!-- Main content area -->      
+      <?php echo content();?>      
     </div>
   </div>
 </div>
